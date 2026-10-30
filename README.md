@@ -22,11 +22,6 @@ Me interesa el desarrollo de software y la resolución de problemas. Soy de Ecua
 | **Sitio web de ICEPOL** | Página multipágina para una academia preuniversitaria: cursos, reseñas y formulario de contacto que guarda los mensajes en una base de datos, con validación en el servidor. | HTML, CSS, JavaScript, PHP, MySQL | En desarrollo |
 | **Sistema POS** | Sistema de punto de venta con programación orientada a objetos. Los datos se almacenan en una base de datos. | POO, MySQL | En desarrollo |
 
-## GitHub
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=jors2007&show_icons=true&theme=dark&hide_border=true" alt="Estadísticas de GitHub" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jors2007&layout=compact&theme=dark&hide_border=true" alt="Lenguajes más usados" />
-
 ## Contacto
 
 <a href="https://www.linkedin.com/in/jordy-andrade-a83b5a362"><img src="https://img.shields.io/badge/LinkedIn-5B8DB8?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
