@@ -23,10 +23,6 @@ Hola querido internauta, bienvenido a mi espacio donde comparto mis proyectos en
 
 <div align="center">
 
-<img src="./fooly-cooly.gif" alt="Fooly Cooly" width="300" />
-
-<br /><br />
-
 **Gracias por darte una pasada por aquí, aquí puedes ir a seguirme y conocer más de mí**
 
 <br />
@@ -34,5 +30,9 @@ Hola querido internauta, bienvenido a mi espacio donde comparto mis proyectos en
 <a href="https://www.linkedin.com/in/jordy-andrade-a83b5a362"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="56" /></a>
 &nbsp;&nbsp;
 <a href="https://www.instagram.com/andresitow_ac"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" width="56" /></a>
+
+<br /><br />
+
+<img src="./fooly-cooly.gif" alt="Fooly Cooly" width="300" />
 
 </div>
