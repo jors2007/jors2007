@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Jors" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#10222f"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fd0ff"/>
+      <stop offset="1" stop-color="#2b9bd6"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    text { font-family: 'Courier New', Consolas, 'DejaVu Sans Mono', monospace; font-size: 16px; fill: #c9d1d9; }
+    .k { fill: #ff7b72; }
+    .t { fill: #79c0ff; }
+    .s { fill: #a5d6ff; }
+    .f { fill: #d2a8ff; }
+
+    /* ---- Código que se escribe solo ---- */
+    .ln { transform-box: fill-box; }
+    .l0 { animation: t0 10s infinite; }
+    .l1 { animation: t1 10s infinite; }
+    .l2 { animation: t2 10s infinite; }
+    .l3 { animation: t3 10s infinite; }
+    .l4 { animation: t4 10s infinite; }
+    .l5 { animation: t5 10s infinite; }
+    @keyframes t0 { 0%,2%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(19)} 8.5%,100%{clip-path:inset(-4px 0 -4px 0)} }
+    @keyframes t1 { 0%,9.5%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(40)} 16%,100%{clip-path:inset(-4px 0 -4px 0)} }
+    @keyframes t2 { 0%,17%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(23)} 23.5%,100%{clip-path:inset(-4px 0 -4px 0)} }
+    @keyframes t3 { 0%,24.5%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(27)} 31%,100%{clip-path:inset(-4px 0 -4px 0)} }
+    @keyframes t4 { 0%,32%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(1)} 38.5%,100%{clip-path:inset(-4px 0 -4px 0)} }
+    @keyframes t5 { 0%,39.5%{clip-path:inset(-4px 100% -4px 0);animation-timing-function:steps(1)} 46%,100%{clip-path:inset(-4px 0 -4px 0)} }
+
+    /* ---- El código tiembla y estalla ---- */
+    .code { transform-box: fill-box; transform-origin: center; animation: codeOut 10s infinite; }
+    @keyframes codeOut {
+      0%,48% { opacity:1; transform:translate(0,0) scale(1); }
+      49%   { transform:translate(-3px,2px) scale(1); }
+      50%   { transform:translate(3px,-2px) scale(1); }
+      51%   { transform:translate(-3px,-2px) scale(1.02); }
+      52%   { opacity:1; transform:translate(3px,2px) scale(1.04); }
+      53%   { opacity:1; transform:translate(0,0) scale(1.08); }
+      56%,100% { opacity:0; transform:translate(0,0) scale(1.7); }
+    }
+
+    .p { font-size: 20px; font-weight: 700; text-anchor: middle; opacity: 0;
+         transform-box: fill-box; transform-origin: center; animation: burst 10s infinite; }
+    @keyframes burst {
+      0%,49.5% { opacity:0; transform:translate(0,0) scale(.2); }
+      50%  { opacity:1; transform:translate(0,0) scale(1); }
+      60%,100% { opacity:0; transform:translate(var(--dx),var(--dy)) scale(.5) rotate(180deg); }
+    }
+
+    .flash { opacity:0; animation: flash 10s infinite; }
+    @keyframes flash { 0%,49.5%{opacity:0} 51%{opacity:.55} 56%,100%{opacity:0} }
+
+    .ring { fill:none; stroke:#79c0ff; stroke-width:3; vector-effect:non-scaling-stroke; opacity:0;
+            transform-box: fill-box; transform-origin:center; animation: ring 10s infinite; }
+    @keyframes ring {
+      0%,49.5% { opacity:0; transform:scale(.2); }
+      50% { opacity:.9; transform:scale(1); }
+      59%,100% { opacity:0; transform:scale(16); }
+    }
+
+    /* ---- Aparece el nombre ---- */
+    .name { font-size: 104px; font-weight: 800; text-anchor: middle; fill: url(#nameGrad); opacity: 0;
+            transform-box: fill-box; transform-origin: center;
+            filter: drop-shadow(0 0 14px rgba(43,155,214,.7));
+            animation: nameIn 10s infinite; }
+    @keyframes nameIn {
+      0%,52% { opacity:0; transform:scale(.3); }
+      56% { opacity:1; transform:scale(1.18); }
+      59% { opacity:1; transform:scale(1); }
+      90% { opacity:1; transform:scale(1); }
+      96%,100% { opacity:0; transform:scale(1); }
+    }
+
+    .meta { font-size: 12px; fill: #8b949e; }
+  </style>
+
+  <rect width="900" height="260" rx="12" fill="url(#bg)"/>
+
+  <!-- Barra tipo editor -->
+  <circle cx="24" cy="22" r="5" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="5" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="5" fill="#27c93f"/>
+  <text class="meta" x="84" y="26">Jors.java</text>
+
+  <!-- Código -->
+  <g class="code">
+    <text class="ln l0" x="250" y="70"><tspan class="k">public class</tspan> <tspan class="t">Jors</tspan> {</text>
+    <text class="ln l1" x="269.2" y="98"><tspan class="k">public static void</tspan> <tspan class="f">main</tspan>(<tspan class="t">String</tspan>[] args) {</text>
+    <text class="ln l2" x="288.4" y="126"><tspan class="t">String</tspan> nombre = <tspan class="s">"Jors"</tspan>;</text>
+    <text class="ln l3" x="288.4" y="154">System.out.<tspan class="f">println</tspan>(nombre);</text>
+    <text class="ln l4" x="269.2" y="182">}</text>
+    <text class="ln l5" x="250" y="210">}</text>
+  </g>
+
+  <!-- Explosión -->
+  <circle class="flash" cx="450" cy="130" r="70" fill="#79c0ff"/>
+  <circle class="ring" cx="450" cy="130" r="20"/>
+  <g>
+    <text class="p" x="450" y="130" style="--dx:260px;--dy:0px;fill:#ff7b72">{</text>
+    <text class="p" x="450" y="130" style="--dx:185px;--dy:77px;fill:#f2cc60">;</text>
+    <text class="p" x="450" y="130" style="--dx:156px;--dy:156px;fill:#79c0ff">0</text>
+    <text class="p" x="450" y="130" style="--dx:92px;--dy:222px;fill:#7ee787">}</text>
+    <text class="p" x="450" y="130" style="--dx:0px;--dy:200px;fill:#ff7b72">1</text>
+    <text class="p" x="450" y="130" style="--dx:-90px;--dy:215px;fill:#f2cc60">(</text>
+    <text class="p" x="450" y="130" style="--dx:-160px;--dy:160px;fill:#79c0ff">&lt;</text>
+    <text class="p" x="450" y="130" style="--dx:-200px;--dy:80px;fill:#7ee787">;</text>
+    <text class="p" x="450" y="130" style="--dx:-270px;--dy:0px;fill:#ff7b72">}</text>
+    <text class="p" x="450" y="130" style="--dx:-190px;--dy:-80px;fill:#f2cc60">1</text>
+    <text class="p" x="450" y="130" style="--dx:-150px;--dy:-150px;fill:#79c0ff">)</text>
+    <text class="p" x="450" y="130" style="--dx:-95px;--dy:-225px;fill:#7ee787">/</text>
+    <text class="p" x="450" y="130" style="--dx:0px;--dy:-210px;fill:#ff7b72">0</text>
+    <text class="p" x="450" y="130" style="--dx:90px;--dy:-215px;fill:#f2cc60">{</text>
+    <text class="p" x="450" y="130" style="--dx:160px;--dy:-160px;fill:#79c0ff">&gt;</text>
+    <text class="p" x="450" y="130" style="--dx:200px;--dy:-85px;fill:#7ee787">=</text>
+  </g>
+
+  <!-- Nombre -->
+  <text class="name" x="450" y="165">Jors</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNTZjMTQwYy0xZGFiLTQ1MjgtOTcxNi1iNjdlZmRlYzgzZWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLRHXomKtzzPU+YUhUJLud4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ZjAxZDQ5ZC03NTE0LTRhY2ItYWQ5YS1iMTEyOWFhOTI2MGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNolwWSA0OGR0dMqo6GNy3YDgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggTuZF7QXdgh9VbQPs7qA0bxLjg59D9fBnkgeyEpqrTLGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaL62qWC3+1QBr2AT17JM44gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPG84D+ugBFYM4rzXvrwlkUYRpv5PaU4xYv2LN96Vnf2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRo8Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE1NmMxNDBjLTFkYWItNDUyOC05NzE2LWI2N2VmZGVjODNlZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZhYjM3YWMyLWNmMDEtNGYxMC04YzMzLTM1OTY3NDc1OGU4M3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBO5kXtBd2CH1VtA+zuoDRvEuODn0P18GeSB7ISmqtMsaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggSdI7XdEBI3PtgqRrMO/Smx9A8ppE7Xl2zik8UA3N9kWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgggVmU0hYBegRWISOJ/1rRS6XR/fP+boCZEtDHzb9pzEl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP1voQc8OAS7PypGUL6YcPjcdM5zR78NKV+EpzRbPI4SwLxThrMtqEu5lq3bYFYBkCsc0JI7hFDWOl4u7ulWGdg=</c2pa:manifest></metadata></svg>
