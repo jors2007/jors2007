@@ -27,7 +27,7 @@ Hola querido internauta, bienvenido a mi espacio donde comparto mis proyectos en
 
 <br /><br />
 
-<img src="./footer.svg" alt="Red informática" width="100%" />
+**Gracias por darte una pasada por aquí, aquí puedes ir a seguirme y conocer más de mí**
 
 <br />
 
