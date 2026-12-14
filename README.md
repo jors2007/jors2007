@@ -8,8 +8,7 @@
 
 </div>
 
-Me interesa el desarrollo de software y la resolución de problemas. Soy de Ecuador. Además doy clases de Física en ICEPOL, una academia de preparación universitaria.
-
+Hola querido internauta, bienvenido a mi espacio donde comparto mis proyectos en donde experimento con nuevas tecnologías y las aplico para la producción, aun no estoy decidido por que área de la computación irme porque todas las áreas despiertan una curiosidad en mi, pero se que de todo ese conocimiento sirve para poder entender más proyectos :-)
 ## Tecnologías
 
 <img src="https://skillicons.dev/icons?i=java,python,androidstudio,mysql,git,html,css,js,php&theme=dark" alt="Java, Python, Android Studio, MySQL, Git, HTML, CSS, JavaScript, PHP" />
