@@ -29,6 +29,10 @@ Hola querido internauta, bienvenido a mi espacio donde comparto mis proyectos en
 
 <img src="./footer.svg" alt="Red informática" width="100%" />
 
-<a href="https://www.linkedin.com/in/jordy-andrade-a83b5a362">LinkedIn</a> · <a href="https://www.instagram.com/andresitow_ac">Instagram</a>
+<br />
+
+<a href="https://www.linkedin.com/in/jordy-andrade-a83b5a362"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" width="56" /></a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/andresitow_ac"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" width="56" /></a>
 
 </div>
